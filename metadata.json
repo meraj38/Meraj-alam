@@ -1,0 +1,6 @@
+{
+  "name": "Animal Classifier",
+  "description": "An AI-powered image classification app that identifies animal species and provides their details using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
